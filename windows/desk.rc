@@ -1,0 +1,39 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "MiniSpiderFX.ico"
+1 RT_MANIFEST "desk.manifest"
+100 RCDATA "../assets/lichtpult/gewebe.png"
+101 RCDATA "../assets/lichtpult/pad1.png"
+102 RCDATA "../assets/lichtpult/pad2.png"
+103 RCDATA "../assets/lichtpult/pad3.png"
+104 RCDATA "../assets/lichtpult/pad4.png"
+105 RCDATA "../assets/lichtpult/pad5.png"
+106 RCDATA "../assets/lichtpult/pad6.png"
+107 RCDATA "../assets/lichtpult/pad7.png"
+108 RCDATA "../assets/lichtpult/pad8.png"
+109 RCDATA "../assets/lichtpult/pad9.png"
+1 VERSIONINFO
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040704B0"
+    BEGIN
+      VALUE "LegalCopyright", "Peer Breier\0"
+      VALUE "CompanyName", "IchPrompteSongs\0"
+      VALUE "FileDescription", "IPS Lichtpult\0"
+      VALUE "FileVersion", "1.2.0.0\0"
+      VALUE "InternalName", "IPSLichtpult\0"
+      VALUE "OriginalFilename", "IPSLichtpult.exe\0"
+      VALUE "ProductName", "IPS Lichtpult\0"
+      VALUE "ProductVersion", "1.2\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0407, 1200
+  END
+END

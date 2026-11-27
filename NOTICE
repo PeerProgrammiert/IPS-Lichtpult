@@ -1,0 +1,41 @@
+IPS Lichtpult
+© 2026 Peer Breier · IchPrompteSongs
+https://ichpromptesongs.de
+
+Rights in this distribution
+
+Peer Breier licenses his own program code, tests and build scripts under the
+MIT License in LICENSE. This grant includes use in commercial software.
+Retain the copyright and permission notice as required by that license.
+
+The following materials are copyright 2026 Peer Breier and are licensed
+separately: the artwork in assets/, windows/MiniSpiderFX.ico, the guide
+docs/Kurzanleitung.pdf, and their copies embedded in the app or installer.
+You may clone or fork the source repository (including a public source
+fork) with those files intact, and use them to build, run and test the app
+locally. You may pass on the complete, unmodified official app or installer
+free of charge with all copyright and license notices intact. Any other
+redistribution, adaptation or separate use of those materials requires
+permission from Peer Breier, subject to rights already granted by law.
+
+A modified app may be distributed under the applicable code licenses using
+your own artwork and documentation. Credit Peer Breier as required for the
+original code and clearly identify the publisher of your version. No rights
+to use the name, brand or logo of IchPrompteSongs as your own branding or
+to imply endorsement are granted. Factual attribution is welcome.
+
+Third-party components keep their own licenses. The restrictions on Peer's
+artwork and guide do not restrict the MIT-licensed code or third-party rights.
+Contact: peer@ichpromptesongs.de
+
+Independent controller for the Fun Generation MiniSpider FX. Product and
+service names identify compatible equipment and software. The interface,
+fixture and streaming software vendors do not publish this application.
+
+The project implements the DMX USB PRO output frame using OS serial APIs.
+No QLC+ plug-in, FTDI driver or streaming application is bundled.
+The guide's button diagrams and the project's UI illustrate the setup.
+
+Windows contains third-party code. See THIRD-PARTY-LICENSES.txt and the full
+texts in Lizenzen next to the executable. In the source tree see windows/licenses
+and windows/vendor. Third-party copyright notices and licenses continue to apply.
